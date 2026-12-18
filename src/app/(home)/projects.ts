@@ -2,6 +2,16 @@ import { IProject } from "@/types"
 
 export const projects: IProject[] = [
   {
+    name: "Avalanches",
+    status: "Active",
+    logo: "/avalanches.png",
+    description: "Explore Swiss ski areas and past avalanches in 3D.",
+    stack: ["three.js", "javascript"],
+    timePeriod: "2026 - now",
+    urlText: "Explore the map",
+    url: "https://avalanches.asierbayon.com",
+  },
+  {
     name: "ANTI GUM",
     status: "Active",
     logo: "/anti-gum.png",
