@@ -16,7 +16,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <Card
       key={project.name}
-      className="overflow-hidden rounded-3xl border-2 bg-zinc-100 md:basis-[calc(50%-0.5rem)]"
+      className="relative overflow-hidden rounded-3xl border-2 bg-zinc-100 md:basis-[calc(50%-0.5rem)]"
     >
       <div className="flex h-full flex-col p-6">
         <div className="flex items-start justify-between">
@@ -34,7 +34,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
             <Link
               href={project.url}
               target="_blank"
-              className="text-muted-foreground hover:text-foreground"
+              rel="noopener noreferrer"
+              aria-label={`Open ${project.name} in a new tab`}
+              className="text-muted-foreground after:absolute after:inset-0 hover:text-foreground"
             >
               <ExternalLink className="h-4 w-4" />
             </Link>
