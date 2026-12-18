@@ -12,6 +12,17 @@ export const projects: IProject[] = [
     url: "https://avalanches.asierbayon.com",
   },
   {
+    name: "Avalanche Rescue",
+    status: "Active",
+    logo: "/avalanche-rescue.svg",
+    description:
+      "Find and dig out your ski partner in a first-person rescue game.",
+    stack: ["three.js", "typescript", "vite"],
+    timePeriod: "2026 - now",
+    urlText: "Play the game",
+    url: "https://avrescue.asierbayon.com",
+  },
+  {
     name: "ANTI GUM",
     status: "Active",
     logo: "/anti-gum.png",
